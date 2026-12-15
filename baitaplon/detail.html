@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chi tiết sản phẩm — Chợ Đồ Cũ Sinh Viên</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 760px; margin: 24px auto; padding: 0 16px; line-height: 1.6; background: #f8fafc; color: #1e293b; }
+    nav { background: #fff; padding: 12px 16px; border: 1px solid #e2e8f0; border-radius: 8px; }
+    nav a { margin-right: 14px; text-decoration: none; color: #1d63ed; font-weight: bold; }
+    .box { background: #fff; border: 1px solid #e2e8f0; padding: 20px; border-radius: 8px; margin-top: 16px; }
+    img { width: 100%; max-width: 480px; height: 240px; object-fit: cover; border-radius: 6px; background: #e2e8f0; }
+    .gia { color: #dc2626; font-size: 20px; font-weight: bold; margin: 8px 0; }
+    .btn { display: inline-block; padding: 10px 16px; background: #1d63ed; color: #fff; text-decoration: none; border-radius: 6px; margin-top: 12px; margin-right: 8px; }
+    .btn-phu { background: #64748b; }
+    hr { border: none; border-top: 1px solid #e2e8f0; margin: 18px 0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Trang chủ</a>
+    <a href="detail.html?id=1">Chi tiết SP 1</a>
+    <a href="detail.html?id=2">Chi tiết SP 2</a>
+    <a href="contact.html">Liên hệ</a>
+  </nav>
+
+  <div class="box">
+    <img id="anh-sp" src="" alt="Ảnh sản phẩm" />
+    <h1 id="ten-sp">Đang tải...</h1>
+    <p class="gia" id="gia-sp"></p>
+    <p><strong>Tình trạng:</strong> <span id="tinh-trang"></span></p>
+    <p><strong>Khu vực:</strong> <span id="khu-vuc"></span></p>
+    <p id="mo-ta"></p>
+
+    <hr />
+    <h2>Thông tin người đăng</h2>
+    <p><strong>Họ tên:</strong> <span id="ten-nguoi-ban"></span></p>
+    <p><strong>Trường:</strong> <span id="truong-nguoi-ban"></span></p>
+    <p><strong>SĐT / Zalo:</strong> <span id="sdt-nguoi-ban"></span></p>
+
+    <a id="nut-lien-he" class="btn" href="contact.html">Liên hệ người đăng</a>
+    <a class="btn btn-phu" href="index.html">Quay lại trang chủ</a>
+  </div>
+
+  <script>
+    const danhSachSanPham = {
+      "1": {
+        ten: "Giáo trình Giải tích 1",
+        gia: "50.000đ",
+        tinhTrang: "Mới 90%, ít ghi chú",
+        khuVuc: "KTX Bách Khoa",
+        moTa: "Sách còn sạch đẹp, bìa nguyên vẹn, phù hợp sinh viên năm nhất.",
+        anh: "https://placehold.co/600x240/eff6ff/1d63ed?text=Giao+Trinh+Giai+Tich+1",
+        nguoiBan: "Minh Anh",
+        truong: "ĐH Bách Khoa",
+        sdt: "0912 345 678"
+      },
+      "2": {
+        ten: "Đèn bàn học chống cận",
+        gia: "120.000đ",
+        tinhTrang: "Dùng tốt, mới 85%",
+        khuVuc: "Cầu Giấy",
+        moTa: "Đèn sạc cổng USB, có 3 mức độ sáng, gọn nhẹ dễ mang chuyển trọ.",
+        anh: "https://placehold.co/600x240/fef3c7/b45309?text=Den+Ban+Hoc",
+        nguoiBan: "Quốc Bảo",
+        truong: "ĐH Thương mại",
+        sdt: "0987 654 321"
+      }
+    };
+
+    const thamSo = new URLSearchParams(window.location.search);
+    const id = thamSo.get("id") || "1";
+    const sp = danhSachSanPham[id] || danhSachSanPham["1"];
+
+    document.title = sp.ten + " — Chợ Đồ Cũ Sinh Viên";
+    document.getElementById("anh-sp").src = sp.anh;
+    document.getElementById("anh-sp").alt = sp.ten;
+    document.getElementById("ten-sp").textContent = sp.ten;
+    document.getElementById("gia-sp").textContent = sp.gia;
+    document.getElementById("tinh-trang").textContent = sp.tinhTrang;
+    document.getElementById("khu-vuc").textContent = sp.khuVuc;
+    document.getElementById("mo-ta").textContent = sp.moTa;
+
+    document.getElementById("ten-nguoi-ban").textContent = sp.nguoiBan;
+    document.getElementById("truong-nguoi-ban").textContent = sp.truong;
+    document.getElementById("sdt-nguoi-ban").textContent = sp.sdt;
+
+    const nutLienHe = document.getElementById("nut-lien-he");
+    nutLienHe.href =
+      "contact.html?sp=" + encodeURIComponent(sp.ten) +
+      "&nguoiBan=" + encodeURIComponent(sp.nguoiBan);
+  </script>
+</body>
+</html>
