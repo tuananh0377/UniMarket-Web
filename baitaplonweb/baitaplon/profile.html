@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thông tin cá nhân - UniMarket</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container navbar">
+
+        <a href="index.html" class="logo">
+            <i class="fa-solid fa-store"></i>
+            UniMarket
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+                <a href="index.html">Trang chủ</a>
+                <a href="products.html">Sản phẩm</a>
+                <a href="post.html">Đăng tin</a>
+                <a href="my-products.html">Tin của tôi</a>
+                <a href="orders.html">Đơn hàng</a>
+                <a href="contact.html">Liên hệ</a>
+                <a href="profile.html" class="active">Tài khoản</a>
+        </nav>
+
+        <div class="auth-buttons">
+            <a href="login.html" class="btn-login">Đăng nhập</a>
+            <a href="register.html" class="btn-register">Đăng ký</a>
+        </div>
+
+    </div>
+</header>
+
+<section class="page-banner">
+    <div class="container">
+        <h1>Thông tin cá nhân</h1>
+        <p>Quản lý tài khoản và thông tin liên hệ của bạn.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <div class="profile-card">
+            <div class="profile-avatar"><i class="fa-solid fa-user"></i></div>
+            <h2 id="profileName">Người dùng</h2>
+            <p id="profileEmail"></p>
+
+            <div class="profile-stats">
+                <div>
+                    <strong id="profileProductCount">0</strong>
+                    <span>Tin đã đăng</span>
+                </div>
+                <div>
+                    <strong id="profileJoined">-</strong>
+                    <span>Tham gia</span>
+                </div>
+            </div>
+
+            <div class="profile-actions">
+                <a href="post.html" class="btn-primary">
+                    <i class="fa-solid fa-plus"></i> Đăng tin mới
+                </a>
+                <a href="my-products.html" class="btn-outline">
+                    <i class="fa-solid fa-box-open"></i> Tin của tôi
+                </a>
+            </div>
+        </div>
+
+        <form class="form-card" id="profileForm">
+            <h2>Cập nhật thông tin</h2>
+            <p class="form-description">Thông tin này sẽ hiển thị cho người mua khi họ xem tin đăng của bạn.</p>
+
+            <div class="form-group">
+                <label for="profileFullName">Họ và tên</label>
+                <input type="text" id="profileFullName" required>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="profilePhone">Số điện thoại</label>
+                    <input type="tel" id="profilePhone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="profileEmailInput">Email</label>
+                    <input type="email" id="profileEmailInput" readonly>
+                    <small>Email dùng để đăng nhập và không thể thay đổi.</small>
+                </div>
+            </div>
+
+            <p id="profileMessage" class="form-message"></p>
+
+            <button type="submit" class="btn-submit">
+                <i class="fa-solid fa-floppy-disk"></i> Lưu thay đổi
+            </button>
+
+            <button type="button" class="btn-logout" id="logoutButton">
+                <i class="fa-solid fa-right-from-bracket"></i> Đăng xuất
+            </button>
+        </form>
+
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-grid">
+
+        <div class="footer-about">
+            <a href="index.html" class="logo footer-logo">
+                <i class="fa-solid fa-store"></i>
+                UniMarket
+            </a>
+
+            <p>
+                Nền tảng mua bán, trao đổi và cho thuê sản phẩm
+                dành cho cộng đồng sinh viên.
+            </p>
+        </div>
+
+        <div class="footer-column">
+            <h3>Liên kết</h3>
+            <a href="index.html">Trang chủ</a>
+            <a href="products.html">Sản phẩm</a>
+            <a href="post.html">Đăng tin</a>
+            <a href="my-products.html">Tin của tôi</a>
+            <a href="orders.html">Đơn hàng</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Tài khoản</h3>
+            <a href="login.html">Đăng nhập</a>
+            <a href="register.html">Đăng ký</a>
+            <a href="profile.html">Thông tin cá nhân</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Hỗ trợ</h3>
+            <a href="contact.html">Liên hệ</a>
+            <a href="contact.html">Trợ giúp</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 UniMarket. Website phục vụ cộng đồng sinh viên.</p>
+    </div>
+</footer>
+
+<script src="js/sample-data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/account.js"></script>
+</body>
+</html>

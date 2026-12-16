@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ - UniMarket</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container navbar">
+
+        <a href="index.html" class="logo">
+            <i class="fa-solid fa-store"></i>
+            UniMarket
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+                <a href="index.html">Trang chủ</a>
+                <a href="products.html">Sản phẩm</a>
+                <a href="post.html">Đăng tin</a>
+                <a href="my-products.html">Tin của tôi</a>
+                <a href="orders.html">Đơn hàng</a>
+                <a href="contact.html" class="active">Liên hệ</a>
+                <a href="profile.html">Tài khoản</a>
+        </nav>
+
+        <div class="auth-buttons">
+            <a href="login.html" class="btn-login">Đăng nhập</a>
+            <a href="register.html" class="btn-register">Đăng ký</a>
+        </div>
+
+    </div>
+</header>
+
+<section class="page-banner">
+    <div class="container">
+        <h1>Liên hệ với UniMarket</h1>
+        <p>Chúng tôi luôn sẵn sàng tiếp nhận ý kiến của bạn.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container contact-grid">
+
+        <div class="contact-info">
+            <h2>Thông tin liên hệ</h2>
+            <p>Nếu bạn gặp vấn đề khi sử dụng website, hãy gửi thông tin cho chúng tôi.</p>
+
+            <div class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                    <h3>Email</h3>
+                    <p>support@unimarket.vn</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                    <h3>Điện thoại</h3>
+                    <p>0123 456 789</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                    <h3>Đối tượng phục vụ</h3>
+                    <p>Cộng đồng sinh viên Việt Nam</p>
+                </div>
+            </div>
+        </div>
+
+        <form id="contactForm" class="form-card">
+            <h2>Gửi tin nhắn</h2>
+
+            <div class="form-group">
+                <label for="contactName">Họ và tên</label>
+                <input type="text" id="contactName" required>
+            </div>
+
+            <div class="form-group">
+                <label for="contactEmail">Email</label>
+                <input type="email" id="contactEmail" required>
+            </div>
+
+            <div class="form-group">
+                <label for="contactSubject">Chủ đề</label>
+                <input type="text" id="contactSubject" required>
+            </div>
+
+            <div class="form-group">
+                <label for="contactContent">Nội dung</label>
+                <textarea id="contactContent" rows="5" required></textarea>
+            </div>
+
+            <p id="contactMessage" class="form-message"></p>
+
+            <button type="submit" class="btn-submit">
+                <i class="fa-solid fa-paper-plane"></i> Gửi liên hệ
+            </button>
+        </form>
+
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-grid">
+
+        <div class="footer-about">
+            <a href="index.html" class="logo footer-logo">
+                <i class="fa-solid fa-store"></i>
+                UniMarket
+            </a>
+
+            <p>
+                Nền tảng mua bán, trao đổi và cho thuê sản phẩm
+                dành cho cộng đồng sinh viên.
+            </p>
+        </div>
+
+        <div class="footer-column">
+            <h3>Liên kết</h3>
+            <a href="index.html">Trang chủ</a>
+            <a href="products.html">Sản phẩm</a>
+            <a href="post.html">Đăng tin</a>
+            <a href="my-products.html">Tin của tôi</a>
+            <a href="orders.html">Đơn hàng</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Tài khoản</h3>
+            <a href="login.html">Đăng nhập</a>
+            <a href="register.html">Đăng ký</a>
+            <a href="profile.html">Thông tin cá nhân</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Hỗ trợ</h3>
+            <a href="contact.html">Liên hệ</a>
+            <a href="contact.html">Trợ giúp</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 UniMarket. Website phục vụ cộng đồng sinh viên.</p>
+    </div>
+</footer>
+
+<script src="js/sample-data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

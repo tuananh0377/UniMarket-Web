@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký - UniMarket</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container navbar">
+        <a href="index.html" class="logo">
+            <i class="fa-solid fa-store"></i> UniMarket
+        </a>
+        <a href="index.html" class="view-all">Trang chủ</a>
+    </div>
+</header>
+
+<section class="auth-section">
+    <div class="auth-card">
+
+        <div class="auth-icon">
+            <i class="fa-solid fa-user-plus"></i>
+        </div>
+
+        <h2>Tạo tài khoản</h2>
+        <p>Tham gia cộng đồng mua bán sinh viên UniMarket.</p>
+
+        <form id="registerForm">
+
+            <div class="form-group">
+                <label for="registerName">Họ và tên</label>
+                <input type="text" id="registerName"
+                    placeholder="Nhập họ và tên" required>
+            </div>
+
+            <div class="form-group">
+                <label for="registerEmail">Email</label>
+                <input type="email" id="registerEmail"
+                    placeholder="Nhập email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="registerPhone">Số điện thoại</label>
+                <input type="tel" id="registerPhone"
+                    placeholder="Nhập số điện thoại" required>
+            </div>
+
+            <div class="form-group">
+                <label for="registerPassword">Mật khẩu</label>
+                <input type="password" id="registerPassword"
+                    minlength="6" placeholder="Tối thiểu 6 ký tự" required>
+            </div>
+
+            <div class="form-group">
+                <label for="confirmPassword">Xác nhận mật khẩu</label>
+                <input type="password" id="confirmPassword"
+                    placeholder="Nhập lại mật khẩu" required>
+            </div>
+
+            <p id="registerMessage" class="form-message"></p>
+
+            <button type="submit" class="btn-submit">Đăng ký tài khoản</button>
+
+        </form>
+
+        <p class="auth-switch">
+            Đã có tài khoản?
+            <a href="login.html">Đăng nhập</a>
+        </p>
+
+    </div>
+</section>
+
+<script src="js/main.js"></script>
+<script src="js/account.js"></script>
+</body>
+</html>
